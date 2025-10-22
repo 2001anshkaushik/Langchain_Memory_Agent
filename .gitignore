@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment variables
+.env
+*.env
+
+# FAISS local storage
+faiss_long_term_memory.index/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings folder
+.vscode/
